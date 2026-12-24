@@ -1,1 +1,2 @@
-﻿strategy_version
+﻿signal_date,rank,code,name,push_level,emotion_score,day_return_pct,pre5_return_pct,market_regime,market_1d_pct,market_5d_pct,market_price_date,market_lag_days,market_source,relative_1d_pct,relative_5d_pct,close_position,volume_ratio_5,dist_ma20_pct,consecutive_days,rank_change,capture_type,snapshot_time,reasons,risks,suggested_action,strategy_version
+2026-12-24,5,000795,英洛华,普通观察,60.0,8.07,,未知,-1.78,-1.21,2026-11-13,41.0,common_index_cache,9.85,,0.654,,0.0,2,11.0,intraday_0950,2026-12-24 09:50:00,人气Top10；当日强涨；站上20日线且不过热；连续上榜确认；人气排名明显上升,-,保留在样本池，继续看次日人气和承接。,v2
